@@ -1,4 +1,4 @@
-# ♟️ Stockfish Localhost GUI
+# ♟️ Stockfish Localhost GUI [نسخه فارسی مستندات | Persian Documentation](README.fa.md)
 
 A lightweight, browser-based chess application powered by the **Stockfish chess engine**. Play chess locally, analyze positions, and get engine-powered move suggestions through a clean and interactive graphical interface.
 
@@ -142,4 +142,3 @@ Stockfish website: https://stockfishchess.org/
 ---
 
 **Enjoy playing and analyzing chess with Stockfish!** ♟️
-[نسخه فارسی مستندات | Persian Documentation](README.fa.md)
