@@ -1,4 +1,7 @@
-[نسخه فارسی مستندات | Persian Documentation](README.fa.md)
+[<img src="Lion_and_Sun.svg" width="24" alt="پرچم شیر و خورشید" /> **مشاهده مستندات فارسی پروژه**](README.fa.md)
+
+---
+
 # ♟️ Stockfish Localhost GUI
 
 A lightweight, browser-based chess application powered by the **Stockfish chess engine**. Play chess locally, analyze positions, and get engine-powered move suggestions through a clean and interactive graphical interface.
