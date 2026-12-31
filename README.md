@@ -142,3 +142,4 @@ Stockfish website: https://stockfishchess.org/
 ---
 
 **Enjoy playing and analyzing chess with Stockfish!** ♟️
+[نسخه فارسی مستندات | Persian Documentation](README.fa.md)
